@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 Guía y descargables para usar la cámara Pixy2 con Arduino UNO (ene 2023): `arduino_pixy2-1.0.3.zip` (librería) y `pixymon_v2_windows-3.0.24.exe` (17 MB). Archivado: solo mantenimiento del README.
 
